@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Hisham – Data analytics portfolio</title>
+<meta name="description" content="Portfolio of Ahmed Hisham, a data science student seeking a data analytics internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F4F6F8;
+    --ink: #16202C;
+    --muted: #5A6676;
+    --rule: #D5DBE3;
+    --accent: #2745D9;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10151C;
+      --ink: #E7ECF3;
+      --muted: #9AA6B6;
+      --rule: #28313D;
+      --accent: #8CA2FF;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.5rem; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .hero { padding: 6rem 0 4rem; }
+  h1 {
+    margin: 0;
+    font-size: clamp(3.25rem, 13vw, 6.5rem);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+  }
+  .bar { width: 5rem; height: 0.5rem; background: var(--accent); margin: 1.75rem 0; }
+  .role { margin: 0 0 1rem; font-size: 1.375rem; font-weight: 600; }
+  .lede { margin: 0 0 1.5rem; max-width: 36rem; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0; padding: 0; list-style: none; font-weight: 600; }
+
+  section { padding: 3rem 0; border-top: 1px solid var(--rule); }
+  h2 { margin: 0 0 1.5rem; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
+  h3 { margin: 0 0 0.25rem; font-size: 1.25rem; font-weight: 600; }
+  p { margin: 0 0 1rem; max-width: 38rem; }
+  .meta { margin: 0 0 0.5rem; color: var(--muted); }
+
+  article { margin-bottom: 2rem; }
+  article:last-child { margin-bottom: 0; }
+  dl { display: grid; grid-template-columns: 8rem 1fr; gap: 0.5rem 1rem; margin: 0.75rem 0 0; }
+  dt { color: var(--muted); font-weight: 600; }
+  dd { margin: 0; max-width: 34rem; }
+  ul.plain { margin: 0; padding-left: 1.25rem; max-width: 38rem; }
+  ul.plain li { margin-bottom: 0.5rem; }
+  .more { margin: 2rem 0 0; font-weight: 600; }
+
+  footer { padding-top: 2rem; padding-bottom: 3rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9375rem; }
+
+  @media (max-width: 34rem) {
+    .hero { padding: 3.5rem 0 3rem; }
+    dl { grid-template-columns: 1fr; gap: 0; }
+    dd { margin-bottom: 0.75rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>Ahmed Hisham</h1>
+    <div class="bar" aria-hidden="true"></div>
+    <p class="role">Data science student seeking a data analytics internship</p>
+    <p class="lede">Data analyst with a software engineering and operations background. I work in Python, SQL, Excel and Power BI, and I’m comfortable handling sensitive data.</p>
+    <ul class="links">
+      <li><a href="https://github.com/Ahamedhizm">GitHub</a></li>
+      <li><a href="mailto:ahamed.hizm@gmail.com">Email</a></li>
+    </ul>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article>
+      <h3>E-commerce data analysis</h3>
+      <dl>
+        <dt>Question</dt><dd>Which products and markets drive sales?</dd>
+        <dt>Data</dt><dd>More than 540,000 e-commerce transactions</dd>
+        <dt>Method</dt><dd>Cleaned null values and invalid entries to keep the data reliable, then analyzed sales trends, top products and high-value markets.</dd>
+        <dt>Finding</dt><dd>The top five markets by revenue included the Netherlands, EIRE and Germany. I also identified the best-selling domestic product.</dd>
+      </dl>
+    </article>
+
+    <article>
+      <h3>Machine learning model comparison for heart disease</h3>
+      <dl>
+        <dt>Question</dt><dd>Which model predicts heart disease best from clinical data?</dd>
+        <dt>Data</dt><dd>Clinical data</dd>
+        <dt>Method</dt><dd>Built Random Forest and SVM classifiers and compared them on accuracy, precision, recall and F1-score.</dd>
+        <dt>Finding</dt><dd>Random Forest performed best, with 88% accuracy.</dd>
+      </dl>
+    </article>
+
+    <p class="more"><a href="https://github.com/Ahamedhizm">See more on GitHub</a></p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <article>
+      <h3>BSc (Hons) Data Science</h3>
+      <p class="meta">London Metropolitan University, Colombo. March 2026 – present</p>
+      <p>Modules: Big Data and Visualisation; Data and Web Development; Artificial Intelligence and Machine Learning; Project Analysis and Practice.</p>
+    </article>
+    <article>
+      <h3>HND in Computing (Data Analytics)</h3>
+      <p class="meta">Pearson, Colombo. June 2024 – October 2025</p>
+      <p>Statistical analysis, Python for data manipulation, visualization and predictive modelling, SQL and data warehousing.</p>
+    </article>
+    <article>
+      <h3>Diploma in Software Engineering</h3>
+      <p class="meta">NIBM, Colombo. 2021 – 2022</p>
+      <p>Software development life cycle, databases, SQL, data modelling and object-oriented design.</p>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Analysis and code</dt><dd>Python, SQL, Excel, data cleaning, exploratory analysis, machine learning</dd>
+      <dt>Dashboards</dt><dd>Power BI, Excel</dd>
+      <dt>Working style</dt><dd>Communication, critical thinking, problem solving, leadership, time management</dd>
+      <dt>Languages</dt><dd>English, Tamil, Sinhala</dd>
+    </dl>
+  </section>
+
+  <section id="courses">
+    <h2>Courses</h2>
+    <ul class="plain">
+      <li>Introduction to End-to-End Analytics Using Microsoft Fabric (Microsoft)</li>
+      <li>Get Started Building with Power BI (Microsoft)</li>
+      <li>Describe the Business Value of Microsoft Power Platform (Microsoft)</li>
+    </ul>
+  </section>
+
+  <section id="leadership">
+    <h2>Leadership</h2>
+    <ul class="plain">
+      <li><strong>Sports Director, Esoft Uni, Colombo (2024).</strong> Led training sessions and workshops, coordinated coaches and administration, and managed the sports budget.</li>
+      <li><strong>President, Islamic Society of Isipathana College (2022 – 2023).</strong> Organized interfaith events and managed the budget and fundraising.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Ahmed Hisham. Reach me at <a href="mailto:ahamed.hizm@gmail.com">ahamed.hizm@gmail.com</a>.</p>
+</footer>
+</body>
+</html>
